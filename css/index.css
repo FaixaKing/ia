@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+section{
+    background-color: rgb(59, 53, 53);
+    height: 100vh;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* titulo */
+h1{
+    color: #fff;
+    text-align: center;
+    margin-bottom: 30px;
+    width: 60%;
+}
+
+/* div que segura os botões */
+.botoes{
+    display: flex;
+    gap: 20px;
+}
+
+/* botão azul */
+.botaoazul{
+    background: #520a0a;
+    color: #fff;
+    height: 60px;
+    width: 200px;
+    border-radius: 20px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* botão cinza */
+.botaocinza{
+    background: #e42525;
+    color: #fff;
+    height: 60px;
+    width: 200px;
+    border-radius: 20px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    margin-top: 200px;
+    gap: 30px;
+    
+}
+.quadrado1{
+    text-align: center;
+    height: 120px;
+    width: 180px;
+    background: #f50000;
+    border-radius: 20px;
+
+}
+.quadrado2{
+    text-align: center;
+    height: 120px;
+    width: 180px;
+    background: #ff00c8;
+    border-radius: 20px;
+
+}
+h3{
+    margin-top: 20px;
+}
+.quadrado3{
+    text-align: center;
+    height: 120px;
+    width: 180px;
+    background: #4c00fc;
+    border-radius: 20px;
+}
+h4{
+    margin-top: 20px;
+}
